@@ -25,13 +25,13 @@ export default function Footer() {
           <p className="footer__tagline">Your trusted partner in healthcare. Quality medicines, reliable service.</p>
         </div>
         <div>
-          <h3>Quick Links</h3>
+          {/* <h3>Quick Links</h3>
           <ul className="footer__list">
             <li><a href="#/">Home</a></li>
             <li><a href="#/products">All Products</a></li>
             <li><a href="#about" onClick={goTo("about")}>About Us</a></li>
             <li><a href="#contact" onClick={goTo("contact")}>Contact</a></li>
-          </ul>
+          </ul> */}
         </div>
         <div id="contact">
           <h3>Contact Us</h3>
