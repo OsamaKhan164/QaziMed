@@ -495,10 +495,10 @@ a.social:hover { background: var(--brand-dark); }
     width: 100%;
     margin-top: 14px;
     padding: 13px 16px;
-    border: 1px solid #c9dfd3;
+    border: 1px solid #d8c5f0;
     border-radius: 12px;
-    background: #eaf4ee;
-    color: #176b50;
+    background: #f3edfb;
+    color: #6536a5;
     font-size: 15px;
     font-weight: 700;
     text-decoration: none;
@@ -506,7 +506,7 @@ a.social:hover { background: var(--brand-dark); }
   }
 
   .hero__previous-orders:active {
-    background: #dcece2;
+    background: #e8dcf7;
   }
 
   .hero__previous-orders span {
