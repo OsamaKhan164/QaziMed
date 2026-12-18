@@ -479,3 +479,38 @@ a.social:hover { background: var(--brand-dark); }
 @media (max-width: 340px) {
   .product-card .btn { font-size: 0.74rem; padding-left: 2px; padding-right: 2px; gap: 4px; white-space: nowrap; }
 }
+
+
+/* Previous Orders - Mobile Only */
+.hero__previous-orders {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .hero__previous-orders {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 14px;
+    padding: 13px 16px;
+    border: 1px solid #c9dfd3;
+    border-radius: 12px;
+    background: #eaf4ee;
+    color: #176b50;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+
+  .hero__previous-orders:active {
+    background: #dcece2;
+  }
+
+  .hero__previous-orders span {
+    font-size: 21px;
+    line-height: 1;
+  }
+}
