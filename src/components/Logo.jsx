@@ -4,7 +4,7 @@ export default function Logo() {
   return (
     <span className="logo">
       <img
-        src="/public/QaziLogo.png"
+        src="/QaziLogo.png"
         alt="Qazi Medicine Company Logo"
         className="logo__image"
       />
