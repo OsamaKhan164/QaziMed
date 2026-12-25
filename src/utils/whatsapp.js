@@ -1,3 +1,4 @@
+
 import { formatPrice } from "./format.js";
 // import { normalizeMobile } from "./validation.js";
 
@@ -17,7 +18,7 @@ const TIMES = "\u00D7";     // ×
 
 // Builds the plain-text order message that the customer reviews and sends in WhatsApp.
 // Only products that can be ordered (in stock) are listed.
-export function buildOrderMessage({ storeName,  address }, summary) {
+export function buildOrderMessage({ storeName, address }, summary) {
   const items = summary.orderable || summary.lines;
   const lines = [
     `${CART} NEW ORDER REQUEST`,
@@ -37,7 +38,7 @@ export function buildOrderMessage({ storeName,  address }, summary) {
     "",
     `${BOX} ORDER DETAILS`,
     "",
-    ...items.map((l, i) => `${i + 1}. ${l.name} ${DASH} ${l.quantity} ${TIMES} ${formatPrice(l.price)} = ${formatPrice(l.lineTotal)}`),
+    ...items.map((l, i) => `${i + 1}. ${l.name} ${DASH} *[${l.quantity}]* ${TIMES} ${formatPrice(l.price)} = ${formatPrice(l.lineTotal)}`),
     "",
     SEPARATOR,
     // "",
